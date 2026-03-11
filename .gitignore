@@ -1,0 +1,31 @@
+﻿# 编译输出
+bin/
+obj/
+publish/
+*.exe
+*.dll
+*.pdb
+
+# 用户特定文件
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# 项目文件
+.vs/
+.vscode/
+
+# 日志文件
+*.log
+
+# 临时文件
+*.tmp
+*.temp
+
+# 包目录
+packages/
+
+# 备份文件
+*.bak
+*.backup
