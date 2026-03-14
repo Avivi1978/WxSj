@@ -1,17 +1,8 @@
-namespace WxSj
+﻿namespace WxSj
 {
     partial class Form1
     {
         private System.ComponentModel.IContainer components = null;
-
-        protected override void Dispose(bool disposing)
-        {
-            if (disposing && (components != null))
-            {
-                components.Dispose();
-            }
-            base.Dispose(disposing);
-        }
 
         #region Windows Form Designer generated code
 
@@ -107,33 +98,33 @@ namespace WxSj
             this.label1.AutoSize = true;
             this.label1.Location = new System.Drawing.Point(30, 33);
             this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(89, 12);
+            this.label1.Size = new System.Drawing.Size(77, 12);
             this.label1.TabIndex = 8;
-            this.label1.Text = "卫星数据源：";
+            this.label1.Text = "卫星数据源:";
             // 
             // label2
             // 
             this.label2.AutoSize = true;
-            this.label2.Location = new System.Drawing.Point(30, 73);
+            this.label2.Location = new System.Drawing.Point(42, 73);
             this.label2.Name = "label2";
             this.label2.Size = new System.Drawing.Size(65, 12);
             this.label2.TabIndex = 9;
-            this.label2.Text = "U盘位置：";
+            this.label2.Text = "U盘路径:";
             // 
             // label3
             // 
             this.label3.AutoSize = true;
-            this.label3.Location = new System.Drawing.Point(30, 113);
+            this.label3.Location = new System.Drawing.Point(42, 113);
             this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(89, 12);
+            this.label3.Size = new System.Drawing.Size(65, 12);
             this.label3.TabIndex = 10;
-            this.label3.Text = "上传目标：";
+            this.label3.Text = "目标路径:";
             // 
             // progressBar1
             // 
             this.progressBar1.Location = new System.Drawing.Point(120, 200);
             this.progressBar1.Name = "progressBar1";
-            this.progressBar1.Size = new System.Drawing.Size(300, 23);
+            this.progressBar1.Size = new System.Drawing.Size(385, 23);
             this.progressBar1.Style = System.Windows.Forms.ProgressBarStyle.Marquee;
             this.progressBar1.TabIndex = 11;
             this.progressBar1.Visible = false;
@@ -169,6 +160,7 @@ namespace WxSj
         private System.Windows.Forms.Button btnSelectSource;
         private System.Windows.Forms.TextBox txtUdisk;
         private System.Windows.Forms.Button btnSelectUdisk;
+
         private System.Windows.Forms.TextBox txtTarget;
         private System.Windows.Forms.Button btnSelectTarget;
         private System.Windows.Forms.Button btnDownloadToUdisk;
