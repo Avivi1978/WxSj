@@ -4,4 +4,6 @@
 *.exe
 *.dll
 *.pdb
+*.user
+*.suo
 /PortableDevEnv
